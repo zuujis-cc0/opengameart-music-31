@@ -1,5 +1,8 @@
 {
- "assets": {},
+ "assets": {
+  "cc0-remakes": "27ea6865d963fba9045dbf310ebdf6c31ff9de75",
+  "chaos-in-the-pit-sandy-pit-area": "0f1ebc1bf602195ccda8ed137211229ea2e8587f"
+ },
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "site": "https://opengameart.org",
  "source": "opengameart",
